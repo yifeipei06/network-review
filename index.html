@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="计算机网络期末复习站：25 道作业原题选择题、5 道大题、五章思维导图与实验专题。">
+  <meta name="theme-color" content="#f4efe3">
+  <title>计算机网络 · 期末复习站</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/home" aria-label="回到首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" role="img"><circle cx="9" cy="11" r="4"/><circle cx="31" cy="11" r="4"/><circle cx="20" cy="30" r="4"/><path d="M12 13.2 17.2 27M28 13.2 22.8 27M13 11h14"/></svg>
+      </span>
+      <span class="brand-text"><strong>计网复习站</strong><small>NETLAB / FINAL</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#/home" data-nav="home">首页</a>
+      <a href="#/focus" data-nav="focus">老师重点</a>
+      <a href="#/courseware" data-nav="courseware">课件</a>
+      <a href="#/quiz" data-nav="quiz">25 道选择</a>
+      <a href="#/big" data-nav="big">5 道大题</a>
+      <a href="#/maps" data-nav="maps">思维导图</a>
+      <a href="#/lab" data-nav="lab">实验</a>
+      <a href="#/cheat" data-nav="cheat">速查表</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="打开导航">☰</button>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航">
+    <a href="#/home">首页</a>
+    <a href="#/focus">老师重点</a>
+    <a href="#/courseware">课件</a>
+    <a href="#/quiz">25 道选择</a>
+    <a href="#/big">5 道大题</a>
+    <a href="#/maps">思维导图</a>
+    <a href="#/lab">实验</a>
+    <a href="#/cheat">速查表</a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <!-- ================= HOME ================= -->
+    <section class="page active" id="page-home" aria-labelledby="home-title">
+      <div class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot"></span> 2026 秋 · 计算机网络期末</p>
+          <h1 id="home-title">把重点<br><em>变成会做的题</em></h1>
+          <p class="hero-lead">按老师画出的重点重新排了一遍：25 道作业原题的选择题、5 道计算/实验大题，再把思维导图和实验串成一条复习线。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#/quiz">开始刷 25 题 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#/big">先看 5 道大题</a>
+          </div>
+          <ul class="hero-meta" aria-label="内容概况">
+            <li><strong>25</strong><span>选择题</span></li>
+            <li><strong>5</strong><span>大题</span></li>
+            <li><strong>5</strong><span>思维导图</span></li>
+            <li><strong>13</strong><span>份课件</span></li>
+            <li><strong>9</strong><span>实验专题</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero-board" aria-label="五道大题清单与复习进度">
+          <div class="board-top">
+            <div>
+              <p class="board-kicker">FINAL / BIG QUESTIONS</p>
+              <h2>5 道大题清单</h2>
+            </div>
+            <div class="big-stamp" aria-hidden="true"><span>5</span><small>BIG</small></div>
+          </div>
+          <ol class="board-list" id="home-big-list"></ol>
+          <div class="board-progress">
+            <div class="progress-head"><span>复习进度</span><span id="home-progress-text">0 / 30</span></div>
+            <div class="progress-track"><i id="home-progress-bar" style="width:0%"></i></div>
+            <p id="home-progress-note">刷完 25 道选择、看完 5 道大题，进度条就会走满。</p>
+          </div>
+          <span class="board-pin" aria-hidden="true"></span>
+        </aside>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>CSMA/CD</span><b>✦</b><span>子网划分</span><b>✦</b><span>距离向量</span><b>✦</b><span>TCP 拥塞控制</span><b>✦</b><span>ARP / 交换表</span><b>✦</b><span>奈氏准则</span><b>✦</b><span>香农公式</span><b>✦</b><span>曼彻斯特编码</span><b>✦</b>
+          <span>CSMA/CD</span><b>✦</b><span>子网划分</span><b>✦</b><span>距离向量</span><b>✦</b><span>TCP 拥塞控制</span><b>✦</b><span>ARP / 交换表</span><b>✦</b><span>奈氏准则</span><b>✦</b><span>香农公式</span><b>✦</b><span>曼彻斯特编码</span><b>✦</b>
+        </div>
+      </div>
+
+      <div class="wrap home-stack">
+        <section class="section-block" aria-labelledby="focus-title">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">01 / WHAT THE TEACHER SAID</p>
+              <h2 id="focus-title">老师划的重点</h2>
+            </div>
+            <a class="text-link" href="#/focus">看完整清单 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="quote-grid" id="teacher-quotes"></div>
+        </section>
+
+        <section class="section-block" aria-labelledby="big-title">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">02 / FIVE BIG QUESTIONS</p>
+              <h2 id="big-title">五道大题，五个拿分点</h2>
+            </div>
+            <a class="text-link" href="#/big">进入大题模式 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="big-overview" id="home-bigs"></div>
+        </section>
+
+        <section class="section-block split-block" aria-labelledby="route-title">
+          <div class="route-card">
+            <div class="section-head compact">
+              <div>
+                <p class="section-kicker">03 / ROUTE</p>
+                <h2 id="route-title">最后一周，这样走</h2>
+              </div>
+            </div>
+            <ol class="route-steps">
+              <li><span class="route-num">01</span><div><h3>先搭骨架</h3><p>用思维导图把五层串起来，知道每章在解决什么问题。</p></div></li>
+              <li><span class="route-num">02</span><div><h3>再刷选择</h3><p>25 道题按章节排好，错了立刻看“题眼”，不要只记答案。</p></div></li>
+              <li><span class="route-num">03</span><div><h3>最后动笔</h3><p>五道大题分别计时，写完再展开标准答案，重点看计算步骤。</p></div></li>
+            </ol>
+          </div>
+          <div class="distribution-card">
+            <div class="section-head compact">
+              <div>
+                <p class="section-kicker">COVERAGE</p>
+                <h2>25 题分布</h2>
+              </div>
+            </div>
+            <div class="chapter-bars" id="chapter-bars"></div>
+            <p class="small-note">第 6 章题量在完整作业里更多；这 25 题优先保留了“协议流程 + 实验综合”的代表题。</p>
+          </div>
+        </section>
+
+        <section class="section-block source-note" aria-label="题目来源说明">
+          <div class="note-icon" aria-hidden="true">i</div>
+          <div>
+            <h3>关于“原题”的说明</h3>
+            <p>25 道选择题全部来自你上传的作业文档，题干、选项、题号都按原题整理，答案附了解释和知识点归属。5 道大题中，CSMA/CD、子网划分、Web 访问分析是作业里的原题；路由综合和拥塞控制作业中只有选择题，因此用 2024、2023 年 408 真题原题补齐，并在卡片上明确标注。</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ================= FOCUS ================= -->
+    <section class="page" id="page-focus" aria-labelledby="focus-page-title">
+      <div class="page-head wrap">
+        <div>
+          <p class="section-kicker">TEACHER'S HIGHLIGHTS</p>
+          <h1 id="focus-page-title">把老师的重点<br>拆成可执行清单</h1>
+        </div>
+        <p class="page-lead">这些话来自你上传的聊天截图和考点梳理。带 <span class="star-inline">★</span> 的是老师直接点名、或历年最先拿分的点。</p>
+      </div>
+      <div class="wrap">
+        <div class="focus-bigmap" id="focus-bigmap" aria-label="大题与章节对应"></div>
+        <div class="focus-grid" id="focus-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= COURSEWARE ================= -->
+    <section class="page" id="page-courseware" aria-labelledby="courseware-page-title">
+      <div class="page-head wrap">
+        <div>
+          <p class="section-kicker">13 LECTURES · 09-15 → 12-18</p>
+          <h1 id="courseware-page-title">课件精华</h1>
+        </div>
+        <p class="page-lead">按老师上传的 13 份课件重新过了一遍。这里不把 PPT 再念一遍，只提炼“课件明确讲过、考试能直接问”的句子，并标出课件没覆盖、需要靠作业和思维导图补的缺口。</p>
+      </div>
+      <div class="wrap cw-stack">
+        <div class="cw-banner">
+          <div>
+            <p class="section-kicker">HOW TO READ</p>
+            <h2>课件是索引，不是押题</h2>
+            <p>它帮你把每一讲的边界划出来：哪一讲在讲什么、哪句话能变成选择题、哪些内容课件里没有。真正拿分，还是要把课件句子落到题上。</p>
+          </div>
+          <div class="cw-count" aria-hidden="true"><strong>13</strong><span>份课件</span><small>09-15 → 12-18</small></div>
+        </div>
+
+        <div class="cw-gaps" id="courseware-gaps" aria-label="课件覆盖缺口"></div>
+
+        <section aria-labelledby="lectures-title">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">LECTURE INDEX</p>
+              <h2 id="lectures-title">13 讲课件索引</h2>
+            </div>
+            <p class="section-side">按讲课日期排列</p>
+          </div>
+          <div class="lecture-grid" id="lecture-grid"></div>
+        </section>
+
+        <section aria-labelledby="cw-notes-title">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">CHAPTER NOTES</p>
+              <h2 id="cw-notes-title">各章课件提炼</h2>
+            </div>
+            <p class="section-side">课件原句 → 考试怎么用</p>
+          </div>
+          <div class="courseware-grid" id="courseware-grid"></div>
+        </section>
+
+        <section class="cw-final" aria-labelledby="cw-final-title">
+          <div>
+            <p class="section-kicker">BEFORE YOU CLOSE THE PPT</p>
+            <h2 id="cw-final-title">课件看完，至少带走这 6 句</h2>
+          </div>
+          <ul>
+            <li><b>IP 不变、MAC 逐跳变</b><span>路由器转发时源/目的 IP 通常不变；NAT 才改 IP。</span></li>
+            <li><b>全双工不用 CSMA/CD</b><span>100M/1G 全双工方式下没有争用问题。</span></li>
+            <li><b>MAC 地址 48 位</b><span>第 1 字节最低位 I/G 区分单站/组；全 1 是广播，只能作目的。</span></li>
+            <li><b>3 个重复 ACK</b><span>ssthresh=cwnd/2，cwnd=ssthresh，然后拥塞避免（本课程教材）。</span></li>
+            <li><b>ARP 请求广播、响应单播</b><span>路由器不转发 ARP；跨网段时 ARP 默认网关。</span></li>
+            <li><b>DNS 缓存减少查询</b><span>本地域名服务器是递归入口，根/TLD/权威通常按迭代方式追问。</span></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- ================= QUIZ ================= -->
+    <section class="page" id="page-quiz" aria-labelledby="quiz-page-title">
+      <div class="page-head wrap">
+        <div>
+          <p class="section-kicker">25 ORIGINAL QUESTIONS</p>
+          <h1 id="quiz-page-title">25 道选择题</h1>
+        </div>
+        <p class="page-lead">全部为作业原题。点选项后立即判分，展开解释、题眼和知识点归属。进度保存在本机浏览器里。</p>
+      </div>
+
+      <div class="wrap quiz-layout">
+        <div class="quiz-main">
+          <div class="quiz-toolbar">
+            <div class="filter-pills" id="quiz-filters" role="group" aria-label="按章节筛选"></div>
+            <button class="text-btn" id="quiz-reset" type="button">重置进度</button>
+          </div>
+          <div id="quiz-stage" class="quiz-stage" aria-live="polite"></div>
+          <div class="quiz-nav">
+            <button class="btn btn-ghost" id="quiz-prev" type="button">← 上一题</button>
+            <span id="quiz-position">1 / 25</span>
+            <button class="btn btn-primary" id="quiz-next" type="button">下一题 →</button>
+          </div>
+        </div>
+
+        <aside class="quiz-aside" aria-label="答题卡">
+          <div class="answer-card">
+            <div class="answer-head">
+              <h2>答题卡</h2>
+              <span id="quiz-score-badge">0 / 0</span>
+            </div>
+            <div class="answer-grid" id="answer-grid"></div>
+            <div class="legend">
+              <span><i class="dot dot-correct"></i>答对</span>
+              <span><i class="dot dot-wrong"></i>答错</span>
+              <span><i class="dot dot-idle"></i>未答</span>
+            </div>
+            <div class="aside-stat">
+              <div><strong id="quiz-correct-count">0</strong><span>答对</span></div>
+              <div><strong id="quiz-wrong-count">0</strong><span>待复习</span></div>
+              <div><strong id="quiz-rate">—</strong><span>正确率</span></div>
+            </div>
+            <button class="btn btn-soft full" id="quiz-wrong-only" type="button" aria-pressed="false">只看错题</button>
+            <details class="answer-key">
+              <summary>答案速查（先做完再看）</summary>
+              <div id="answer-key" class="answer-key-grid"></div>
+            </details>
+          </div>
+          <p class="aside-note">题目里出现的“作业第 n 题”对应你上传的章节作业文档。</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= BIG ================= -->
+    <section class="page" id="page-big" aria-labelledby="big-page-title">
+      <div class="page-head wrap">
+        <div>
+          <p class="section-kicker">FIVE BIG QUESTIONS</p>
+          <h1 id="big-page-title">5 道大题</h1>
+        </div>
+        <p class="page-lead">先自己在纸上写一遍，再展开。每道题都给了标准答案、推理过程和踩分点；不要只看“最后那个数”。</p>
+      </div>
+      <div class="wrap">
+        <div class="big-tools">
+          <div class="big-legend">
+            <span><i class="tag-dot tag-homework"></i>作业原题</span>
+            <span><i class="tag-dot tag-extra"></i>补充真题</span>
+            <span>点击卡片展开 / 收起</span>
+          </div>
+          <button class="btn btn-soft" id="big-open-all" type="button">全部展开</button>
+        </div>
+        <div class="big-list" id="big-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= MAPS ================= -->
+    <section class="page" id="page-maps" aria-labelledby="maps-page-title">
+      <div class="page-head wrap">
+        <div>
+          <p class="section-kicker">MIND MAPS</p>
+          <h1 id="maps-page-title">思维导图</h1>
+        </div>
+        <p class="page-lead">五章原版导图 + 第六章自绘速查。点击图片放大，卡片的 PDF 按钮可下载原始文件。</p>
+      </div>
+      <div class="wrap">
+        <div class="maps-grid" id="maps-grid"></div>
+        <div class="manual-strip">
+          <div>
+            <p class="section-kicker">EXPERIMENT</p>
+            <h2>实验手册</h2>
+            <p>Wireshark、Packet Tracer、ARP、子网、ICMP、RIP、NAPT、TCP、DNS/DHCP 的截图和步骤都在这里。</p>
+          </div>
+          <a class="btn btn-primary" href="assets/docs/experiment-guide.pdf" target="_blank" rel="noopener">打开实验 PDF <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LAB ================= -->
+    <section class="page" id="page-lab" aria-labelledby="lab-page-title">
+      <div class="page-head wrap">
+        <div>
+          <p class="section-kicker">LAB & PACKET ANALYSIS</p>
+          <h1 id="lab-page-title">实验专题</h1>
+        </div>
+        <p class="page-lead">实验不是“做过了就行”。抓包大题要能说清：这一帧从哪来、到哪去、地址怎么变、下一帧是什么。</p>
+      </div>
+      <div class="wrap">
+        <div class="lab-toolkit">
+          <div class="toolkit-card">
+            <p class="section-kicker">FIVE STEPS</p>
+            <h2>抓包大题固定动作</h2>
+            <ol class="lab-steps">
+              <li><div><b>定过滤器</b><span>ip.addr / tcp.port / arp / dns</span></div></li>
+              <li><div><b>读四层</b><span>Frame → Ethernet → IP → TCP/UDP</span></div></li>
+              <li><div><b>找地址</b><span>源/目的 IP、源/目的 MAC、端口</span></div></li>
+              <li><div><b>看 Flags</b><span>SYN / ACK / FIN / RST</span></div></li>
+              <li><div><b>写过程</b><span>ARP → DNS → TCP → HTTP</span></div></li>
+            </ol>
+          </div>
+          <div class="toolkit-card filter-card">
+            <p class="section-kicker">WIRESHARK FILTERS</p>
+            <h2>常用过滤器</h2>
+            <div class="filter-list">
+              <div><code>ip.addr == 192.168.1.2</code><span>和该 IP 相关</span></div>
+              <div><code>ip.src == 192.168.1.2</code><span>由它发出</span></div>
+              <div><code>tcp.port == 80</code><span>HTTP / TCP 端口</span></div>
+              <div><code>arp</code><span>只看 ARP</span></div>
+              <div><code>dns</code><span>只看 DNS</span></div>
+              <div><code>tcp.flags.syn == 1</code><span>握手 SYN</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="device-table-wrap">
+          <h2>三台设备一张表</h2>
+          <div class="table-scroll">
+            <table class="device-table">
+              <thead><tr><th>设备</th><th>层次</th><th>转发依据</th><th>冲突域</th><th>广播域</th></tr></thead>
+              <tbody>
+                <tr><td><b>集线器 Hub</b></td><td>物理层</td><td>比特转发</td><td>所有端口同一个</td><td>所有端口同一个</td></tr>
+                <tr><td><b>交换机 Switch</b></td><td>数据链路层</td><td>MAC 地址</td><td>每端口独立</td><td>默认同一个（VLAN 可切）</td></tr>
+                <tr><td><b>路由器 Router</b></td><td>网络层</td><td>IP 地址 / 路由表</td><td>每接口独立</td><td>每接口独立</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="lab-grid" id="lab-grid"></div>
+        <div class="lab-cta">
+          <p>需要看截图和命令？打开原始实验手册。</p>
+          <a class="btn btn-primary" href="assets/docs/experiment-guide.pdf" target="_blank" rel="noopener">实验 PDF <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHEAT ================= -->
+    <section class="page" id="page-cheat" aria-labelledby="cheat-page-title">
+      <div class="page-head wrap">
+        <div>
+          <p class="section-kicker">LAST-MINUTE SHEET</p>
+          <h1 id="cheat-page-title">速查表</h1>
+        </div>
+        <p class="page-lead">考前只看这些。公式后面附了“什么时候用”，比死背字母更重要。</p>
+      </div>
+      <div class="wrap">
+        <div class="cheat-grid" id="cheat-grid"></div>
+        <div class="final-checklist">
+          <h2>考前 10 条</h2>
+          <ol>
+            <li>发送时延和传播时延分开算；带宽提高只减少发送时延。</li>
+            <li>奈氏看“无噪声 + 状态数”，香农看“带宽 + 信噪比”。</li>
+            <li>曼彻斯特中间必跳；差分曼彻斯特看码元起点边界。</li>
+            <li>CSMA/CD 最小帧 Lmin=2τR；退避最大是 2^k−1 个争用期。</li>
+            <li>子网先算网络地址与广播地址，再数可用主机和路由器接口。</li>
+            <li>分片数据长度是 8 的倍数，片偏移按 8B 为单位。</li>
+            <li>RIP 16 不可达；距离向量更新是“直连 + 邻居”取最小。</li>
+            <li>TCP 窗口 = min(cwnd, rwnd)；超时后 cwnd 回到 1，ssthresh 减半。</li>
+            <li>SYN / FIN 各占 1 个序号；TIME_WAIT 等 2MSL。</li>
+            <li>抓包先看 ARP，再看 DNS，再看 TCP 握手，最后才是 HTTP。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">NETLAB / FINAL</p>
+        <p>计算机网络期末复习站 · 内容以你上传的作业和老师重点为依据。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#/quiz">刷题</a>
+        <a href="#/big">大题</a>
+        <a href="#/maps">导图</a>
+        <a href="#/cheat">速查</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Map lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-head">
+        <div>
+          <p class="section-kicker">MIND MAP</p>
+          <h2 id="lightbox-title">思维导图</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-lightbox aria-label="关闭大图">✕</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-image" alt="">
+      </div>
+      <div class="lightbox-foot">
+        <span>滚轮 / 拖动滚动条查看细节</span>
+        <a class="btn btn-primary" id="lightbox-pdf" href="#" target="_blank" rel="noopener">下载 PDF <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">本复习站需要 JavaScript 才能显示题目和答题互动。请启用 JavaScript，或直接打开 assets/docs 下的 PDF。</div>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
